@@ -1,0 +1,1 @@
+export function convertCurrency(amount: string, rate: number): string { const n = parseFloat(amount.replace(',', '.')); return isNaN(n) ? '0.00' : (n * rate).toFixed(2); }

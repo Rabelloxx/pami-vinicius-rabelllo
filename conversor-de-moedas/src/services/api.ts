@@ -1,0 +1,2 @@
+const BASE_URL = 'https://api.exchangerate-api.com/v4/latest';
+export async function exchangeRateApi(fromCurrency: string) { const res = await fetch(`${BASE_URL}/${fromCurrency}`); if (!res.ok) throw new Error('Erro'); return res.json(); }
